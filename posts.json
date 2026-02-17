@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "slug": "mi-primera-entrada",
+        "title": "Mi primera entrada de blog",
+        "date": "2026-01-03",
+        "excerpt": "Hoy comienzo esta aventura de escribir un blog personal. Estoy emocionado por compartir mis pensamientos y experiencias con el mundo.",
+        "image": "images/post1.jpg",
+        "tags": ["personal", "inicio", "reflexiones"],
+        "content": "<h2>El comienzo de una nueva aventura</h2><p>Hoy es un día especial. He decidido comenzar este blog personal para compartir mis pensamientos, experiencias y aprendizajes con el mundo. Durante mucho tiempo he querido tener un espacio donde poder expresarme libremente y documentar mi viaje personal y profesional.</p><h3>¿Por qué un blog?</h3><p>En la era de las redes sociales, donde todo es efímero y superficial, un blog representa algo más permanente y profundo. Es un espacio donde puedo desarrollar ideas completas, reflexionar con calma y crear contenido que realmente aporte valor.</p><p>Me emociona pensar en todas las historias que compartiré aquí, los desafíos que documentaré y las lecciones que aprenderé en el camino. Este es solo el comienzo de algo grande.</p><h3>Qué esperar de este blog</h3><p>En este espacio compartiré:</p><ul><li>Reflexiones personales sobre la vida y el crecimiento personal</li><li>Experiencias de aprendizaje en tecnología y desarrollo</li><li>Aventuras y viajes que realice</li><li>Fotografías y momentos especiales</li></ul><p>Gracias por acompañarme en este viaje. ¡Nos vemos en la próxima entrada!</p>"
+    }
+]
